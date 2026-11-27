@@ -1,7 +1,4 @@
-
-
-<!--
-**shahithmohamed202-collab/shahithmohamed202-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub p# Hey, I'm Shahith Mohamed K. 👋
+# Hey, I'm Shahith Mohamed K. 👋
 
 ### Software Developer | AI & Machine Learning Enthusiast | Full-Stack Developer
 
@@ -199,16 +196,4 @@ Open to learning opportunities, meaningful collaborations, internships, and open
 
 ### "Build with curiosity. Engineer with purpose. Grow through contribution."
 
-⭐ Thanks for visiting my profile!rofile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⭐ Thanks for visiting my profile!
